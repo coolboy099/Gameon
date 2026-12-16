@@ -18,3 +18,9 @@
 .world-shell .drive-overlay{z-index:3}
 .world-grid{grid-template-columns:1.5fr 1fr}
 @media(max-width:760px){.world-art-title{font-size:48px}.world-shell .drive-stage{height:60vh;min-height:340px}.world-grid{grid-template-columns:1fr}}
+
+/* SuperTuxKart WebAssembly catalogue art */
+.stk-art{background:linear-gradient(145deg,#123b56 0%,#1b786f 48%,#d5a94e 100%);overflow:hidden}
+.stk-art-title{position:absolute;z-index:2;left:8%;top:48px;font:900 58px/.78 'Barlow Condensed';letter-spacing:2px;color:#fff;text-shadow:0 4px 18px #061c29}
+.stk-art-track{position:absolute;left:25%;right:-15%;bottom:-78px;height:190px;border:18px solid #252c3d;border-radius:50%;transform:rotate(-16deg);box-shadow:0 0 0 4px #e5d8a8,0 12px 25px #07121d99}
+.stk-art-track:after{content:"";position:absolute;left:50%;top:-12px;height:100%;border-left:4px dashed #fff3}
