@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b16"><title>SHADOWPLAY ARCADE</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="/"><span class="brand-mark">S</span><span>SHADOWPLAY<span class="muted"> ARCADE</span></span></a><span class="top-tag">TV + PHONE PLAY</span></header>
+<main class="shell">
+<section class="hero">
+  <div class="eyebrow"><i></i> YOUR LIVING ROOM. YOUR ARCADE.</div>
+  <h1>PLAY BIG.<br><span>CONTROL SMART.</span></h1>
+  <p class="hero-copy">Your TV becomes the screen. Your phone becomes the controller. No console required.</p>
+  <div class="hero-actions"><a class="button primary" href="#games">EXPLORE GAMES <span>↘</span></a><button class="button secondary" id="pairBtn">CONNECT PHONE <span>⌁</span></button></div>
+  <div class="hero-art" aria-hidden="true"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="screen-card"><div class="screen-top"><b>SHADOWPLAY</b><span>● LIVE ARCADE</span></div><div class="screen-game"><div class="sun"></div><div class="mountain m1"></div><div class="mountain m2"></div><div class="road"></div><div class="car">▰</div></div><div class="screen-foot"><span>PLAYER 01</span><span>READY TO PLAY</span></div></div><div class="phone-card"><div class="phone-speaker"></div><div class="phone-cross">＋</div><div class="phone-buttons"><i></i><i></i><i></i><i></i></div></div></div>
+</section>
+<section class="how" id="connect">
+  <div><span class="step">01</span><b>OPEN ON TV</b><p>Visit this site in your Samsung TV browser.</p></div>
+  <div><span class="step">02</span><b>PAIR YOUR PHONE</b><p>Tap Connect Phone and enter the room code.</p></div>
+  <div><span class="step">03</span><b>PLAY TOGETHER</b><p>Keep the game on TV and use your phone to control it.</p></div>
+</section>
+<section class="games" id="games"><div class="section-head"><div><div class="eyebrow">THE GAME LIBRARY</div><h2>CHOOSE YOUR <span>GAME.</span></h2></div><span class="count">01 / STARTER GAME</span></div>
+<div class="game-grid"><article class="game-tile featured"><div class="game-visual neon"><span class="game-label">ARCADE ORIGINAL</span><div class="neon-title">NEON<br>DODGE</div><div class="neon-ball"></div><div class="neon-floor"></div></div><div class="tile-info"><div><h3>NEON DODGE</h3><p>Arcade · 1 Player · Phone controls</p></div><a class="play-link" href="/game.html" aria-label="Play Neon Dodge">PLAY ↗</a></div></article>
+<article class="submit-tile"><div class="plus">＋</div><h3>GOT A GAME?</h3><p>Suggest a browser game for the SHADOWPLAY library.</p><button class="text-button" id="submitBtn">SUBMIT A GAME ↗</button></article></div>
+</section>
+<footer><span>© 2026 SHADOWPLAY ARCADE</span><span>BUILT FOR THE BIG SCREEN.</span></footer>
+</main>
+<div class="modal-backdrop" id="pairModal"><section class="modal"><button class="close" data-close="pairModal">×</button><div class="eyebrow">PHONE CONTROLLER PAIRING</div><h2>CONNECT YOUR<br><span>CONTROLLER.</span></h2><p>Keep this page open on your TV. On your phone, open the controller page and enter this code.</p><div class="room-code" id="roomCode">-----</div><div class="connection-state" id="connectionState">Creating a room…</div><a class="button primary full" id="phoneLink" href="/controller.html">OPEN PHONE CONTROLLER ↗</a><small>Both devices need an internet connection. Same Wi-Fi is recommended.</small></section></div>
+<div class="modal-backdrop" id="submitModal"><section class="modal"><button class="close" data-close="submitModal">×</button><div class="eyebrow">COMMUNITY SUBMISSIONS</div><h2>SUBMIT A <span>GAME.</span></h2><p>Share a browser-playable game for review.</p><form id="submitForm"><label>GAME TITLE<input name="title" required maxlength="70" placeholder="Your game name"></label><label>GAME URL<input name="url" type="url" required placeholder="https://example.com/game"></label><label>SHORT DESCRIPTION<textarea name="description" maxlength="500" placeholder="What makes it fun?"></textarea></label><button class="button primary full" type="submit">SEND FOR REVIEW ↗</button><div class="form-note" id="formNote"></div></form></section></div>
+<script src="/socket.io/socket.io.js"></script><script src="/app.js"></script>
+</body></html>
