@@ -1,0 +1,14 @@
+{
+  "name": "shadowplay-arcade",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SHADOWPLAY ARCADE - TV gaming with phone controller",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
