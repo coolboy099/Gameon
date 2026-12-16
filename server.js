@@ -11,6 +11,7 @@ const rooms = new Map();
 const submissions = [];
 
 app.use(express.json({ limit: "30kb" }));
+app.use("/vendor", express.static(path.join(__dirname, "node_modules/three/build")));
 app.use(express.static(path.join(__dirname, "public")));
 app.get("/healthz", (_req, res) => res.json({ ok: true, app: "SHADOWPLAY ARCADE" }));
 app.get("/api/catalog", (_req, res) => res.json([
